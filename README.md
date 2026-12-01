@@ -1,4 +1,4 @@
-# MCU LAB5: UART and ADC
+# LAB5: UART and ADC
 
 ## Introduction
 
